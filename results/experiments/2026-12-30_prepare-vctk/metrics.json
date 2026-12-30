@@ -1,0 +1,45 @@
+{
+  "n_speakers": {
+    "test": 11,
+    "train": 87,
+    "val": 11
+  },
+  "n_speakers_by_gender": {
+    "test": {
+      "F": 6,
+      "M": 5
+    },
+    "train": {
+      "F": 51,
+      "M": 36
+    },
+    "val": {
+      "F": 6,
+      "M": 5
+    }
+  },
+  "n_files": {
+    "test": {
+      "dac_16khz": 4578,
+      "encodec_24khz_6kbps": 4578,
+      "real": 4578
+    },
+    "train": {
+      "dac_16khz": 35290,
+      "encodec_24khz_6kbps": 35290,
+      "real": 35290
+    },
+    "val": {
+      "dac_16khz": 4415,
+      "encodec_24khz_6kbps": 4415,
+      "real": 4415
+    }
+  },
+  "hours_per_condition": {
+    "dac_16khz": 41.21,
+    "encodec_24khz_6kbps": 41.21,
+    "real": 41.21
+  },
+  "wall_clock_minutes_this_run": 7.4,
+  "git_commit": "b7bde18"
+}
