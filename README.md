@@ -9,6 +9,26 @@ Joint semester project for SIWY (explainable AI) and WIMU (audio and latent repr
 
 Full scope, research questions, plan and risks: [docs/project.md](docs/project.md).
 
+## Codecs and data
+
+**Codecs.** Both are acoustic RVQ codecs with open weights and per-level code access:
+
+| | Codec | Model | Setting | RVQ levels |
+|---|---|---|---|---|
+| A | EnCodec | `facebook/encodec_24khz` | 6 kbps, 75 Hz | 8 |
+| B | DAC | `descript/dac_16khz` | 6 kbps, 50 Hz | 12 |
+
+SpeechTokenizer (level 1 distilled from HuBERT) is a possible third codec, used only for the C4 analysis and only if time allows.
+
+**Dataset.** Built locally from [VCTK](https://datashare.ed.ac.uk/handle/10283/3443) (CC-BY-4.0, about 110 English speakers):
+
+- *Real:* the original VCTK recordings.
+- *Fake:* the same recordings resynthesized through each codec (encode, then decode).
+- *Splits:* speaker-disjoint.
+- *Normalization:* every condition is resampled, segmented and loudness-normalized identically before it reaches the detector.
+
+Running the codecs locally is needed anyway for C4 (per-level codes and decoding from the first k levels), and it keeps normalization under our control. [CodecFake](https://huggingface.co/datasets/rogertseng/CodecFake) (Wu et al., 2024; the same VCTK-through-codecs recipe) serves only as a reference and cross-check. Dataset details and licences are recorded in [data/README.md](data/README.md).
+
 ## Structure
 
 ```
