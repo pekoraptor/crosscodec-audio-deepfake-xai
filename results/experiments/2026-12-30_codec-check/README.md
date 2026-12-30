@@ -15,7 +15,7 @@
 | Levels, frame rate | 8, 75 Hz | 12, 50 Hz |
 | Log-mel L1, k = 1 / all levels | 1.53 / 0.89 | 2.06 / 0.50 |
 | SNR, k = 1 / all levels | 2.1 / 6.6 dB | −0.5 / 9.4 dB |
-| Real-time factor (MPS) | 0.015 (9 min per 10 h of audio) | 0.046 (28 min per 10 h) |
+| Real-time factor (MPS) | 0.015 (9 min per 10 h of audio) | 0.046 (27 min per 10 h) |
 
 - Quality rises steadily with k for both codecs (`figures/prefix_decoding_quality.png`), so decoding from the first k levels behaves as expected.
 - Level 1 has the lowest code entropy for both codecs (6.5 and 7.2 bits vs about 7.4 and 8.3 for later levels), so each later level uses more of its codebook than level 1 does.

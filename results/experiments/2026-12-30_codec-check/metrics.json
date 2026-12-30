@@ -228,13 +228,13 @@
   "speed": [
     {
       "codec": "encodec_24khz_6kbps",
-      "rtf": 0.015296261209220379,
-      "minutes_per_10h_audio": 9.177756725532227
+      "rtf": 0.014830229285368304,
+      "minutes_per_10h_audio": 8.898137571220982
     },
     {
       "codec": "dac_16khz",
-      "rtf": 0.04623239874220739,
-      "minutes_per_10h_audio": 27.739439245324434
+      "rtf": 0.04559180801536785,
+      "minutes_per_10h_audio": 27.35508480922071
     }
   ],
   "clips": "hf-internal-testing/librispeech_asr_dummy (clean/validation)",
