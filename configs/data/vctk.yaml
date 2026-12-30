@@ -1,0 +1,8 @@
+# Local VCTK dataset: real recordings plus codec resynthesis, normalized identically.
+vctk_root: data/raw/vctk/VCTK-Corpus-0.92
+out_dir: data/processed/vctk
+codecs: [encodec_24khz_6kbps, dac_16khz]
+split_fractions: [0.8, 0.1, 0.1]   # train / val / test, by speaker, stratified by gender
+split_seed: 0
+exclude_speakers: [p315]           # no transcripts in VCTK 0.92
+limit_utterances: null             # set an int for a quick test run
