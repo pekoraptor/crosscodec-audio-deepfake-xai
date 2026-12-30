@@ -57,13 +57,14 @@ def main() -> None:
         todo = [k for k, p in targets.items() if not p.exists()] + [k for k, p in codes_paths.items() if not p.exists()]
         if todo:
             wav, sr = audio.load_mono(root / u.path)
+            length16 = audio.resample(wav, sr, audio.TARGET_SR).numel()
             if not targets["real"].exists():
                 _save(targets["real"], audio.to_detector_input(wav, sr))
             for c in codecs:
                 if targets[c.name].exists() and codes_paths[c.name].exists():
                     continue
                 y, codes = c.resynthesize(audio.resample(wav, sr, c.sample_rate))
-                _save(targets[c.name], audio.to_detector_input(y, c.sample_rate))
+                _save(targets[c.name], audio.to_detector_input(y, c.sample_rate, length16))
                 codes_paths[c.name].parent.mkdir(parents=True, exist_ok=True)
                 np.save(codes_paths[c.name], codes.numpy().astype(np.int16))
 

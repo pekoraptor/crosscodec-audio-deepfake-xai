@@ -46,9 +46,14 @@ def loudness_normalize(wav: torch.Tensor, sr: int, target_lufs: float = TARGET_L
     return torch.from_numpy(x.astype(np.float32))
 
 
-def to_detector_input(wav: torch.Tensor, sr: int) -> torch.Tensor:
-    """The common final step for every condition: resample to 16 kHz, trim both edges, loudness-normalize."""
+def to_detector_input(wav: torch.Tensor, sr: int, length: int | None = None) -> torch.Tensor:
+    """The common final step for every condition: resample to 16 kHz, trim both edges, loudness-normalize.
+
+    ``length`` (samples at 16 kHz, before trimming) crops or pads the resampled audio, so that conditions
+    resampled along different paths (e.g. 48 -> 24 -> 16 kHz vs 48 -> 16 kHz) end up the same length."""
     wav = resample(wav, sr, TARGET_SR)
+    if length is not None:
+        wav = wav[:length] if wav.numel() >= length else torch.nn.functional.pad(wav, (0, length - wav.numel()))
     edge = TARGET_SR * EDGE_TRIM_MS // 1000
     return loudness_normalize(wav[edge:-edge], TARGET_SR)
 

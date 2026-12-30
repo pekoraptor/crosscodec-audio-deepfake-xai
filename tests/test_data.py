@@ -22,3 +22,12 @@ def test_loudness_normalize_hits_target():
     y = audio.loudness_normalize(wav, audio.TARGET_SR)
     lufs = pyloudnorm.Meter(audio.TARGET_SR).integrated_loudness(y.double().numpy())
     assert abs(lufs - audio.TARGET_LUFS) < 0.5
+
+
+def test_detector_input_length_matches_across_resampling_paths():
+    for n in (48_000 * 3 + 7, 48_000 * 2 + 1, 99_999):
+        wav = torch.randn(n) * 0.1
+        real = audio.to_detector_input(wav, 48_000)
+        via24 = audio.resample(wav, 48_000, 24_000)
+        fake = audio.to_detector_input(via24, 24_000, length=audio.resample(wav, 48_000, audio.TARGET_SR).numel())
+        assert fake.numel() == real.numel()
