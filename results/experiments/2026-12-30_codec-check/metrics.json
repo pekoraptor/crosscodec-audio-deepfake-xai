@@ -1,0 +1,243 @@
+{
+  "codecs": [
+    {
+      "codec": "encodec_24khz_6kbps",
+      "sample_rate": 24000,
+      "frame_rate": 75,
+      "n_levels": 8,
+      "kbps": 6.0,
+      "device": "mps"
+    },
+    {
+      "codec": "dac_16khz",
+      "sample_rate": 16000,
+      "frame_rate": 50,
+      "n_levels": 12,
+      "kbps": 6.0,
+      "device": "mps"
+    }
+  ],
+  "prefix_decoding_mean_over_clips": {
+    "dac_16khz": {
+      "1": {
+        "logmel_l1": 2.059,
+        "snr_db": -0.481
+      },
+      "2": {
+        "logmel_l1": 1.39,
+        "snr_db": 1.216
+      },
+      "3": {
+        "logmel_l1": 1.144,
+        "snr_db": 2.193
+      },
+      "4": {
+        "logmel_l1": 0.981,
+        "snr_db": 3.349
+      },
+      "5": {
+        "logmel_l1": 0.874,
+        "snr_db": 4.333
+      },
+      "6": {
+        "logmel_l1": 0.786,
+        "snr_db": 5.289
+      },
+      "7": {
+        "logmel_l1": 0.72,
+        "snr_db": 6.06
+      },
+      "8": {
+        "logmel_l1": 0.668,
+        "snr_db": 6.831
+      },
+      "9": {
+        "logmel_l1": 0.624,
+        "snr_db": 7.506
+      },
+      "10": {
+        "logmel_l1": 0.583,
+        "snr_db": 8.143
+      },
+      "11": {
+        "logmel_l1": 0.541,
+        "snr_db": 8.82
+      },
+      "12": {
+        "logmel_l1": 0.503,
+        "snr_db": 9.419
+      }
+    },
+    "encodec_24khz_6kbps": {
+      "1": {
+        "logmel_l1": 1.532,
+        "snr_db": 2.065
+      },
+      "2": {
+        "logmel_l1": 1.202,
+        "snr_db": 3.473
+      },
+      "3": {
+        "logmel_l1": 1.095,
+        "snr_db": 4.323
+      },
+      "4": {
+        "logmel_l1": 1.01,
+        "snr_db": 4.955
+      },
+      "5": {
+        "logmel_l1": 0.966,
+        "snr_db": 5.432
+      },
+      "6": {
+        "logmel_l1": 0.939,
+        "snr_db": 5.896
+      },
+      "7": {
+        "logmel_l1": 0.911,
+        "snr_db": 6.372
+      },
+      "8": {
+        "logmel_l1": 0.886,
+        "snr_db": 6.645
+      }
+    }
+  },
+  "level_entropy_bits_clip0": [
+    {
+      "codec": "encodec_24khz_6kbps",
+      "level": 1,
+      "unique_codes": 180,
+      "entropy_bits": 6.451594525021539
+    },
+    {
+      "codec": "encodec_24khz_6kbps",
+      "level": 2,
+      "unique_codes": 240,
+      "entropy_bits": 6.8536827892655605
+    },
+    {
+      "codec": "encodec_24khz_6kbps",
+      "level": 3,
+      "unique_codes": 275,
+      "entropy_bits": 7.300716602543955
+    },
+    {
+      "codec": "encodec_24khz_6kbps",
+      "level": 4,
+      "unique_codes": 281,
+      "entropy_bits": 7.239265589922209
+    },
+    {
+      "codec": "encodec_24khz_6kbps",
+      "level": 5,
+      "unique_codes": 304,
+      "entropy_bits": 7.396096562519688
+    },
+    {
+      "codec": "encodec_24khz_6kbps",
+      "level": 6,
+      "unique_codes": 296,
+      "entropy_bits": 7.330990768122442
+    },
+    {
+      "codec": "encodec_24khz_6kbps",
+      "level": 7,
+      "unique_codes": 304,
+      "entropy_bits": 7.384061354963729
+    },
+    {
+      "codec": "encodec_24khz_6kbps",
+      "level": 8,
+      "unique_codes": 301,
+      "entropy_bits": 7.432672112067555
+    },
+    {
+      "codec": "dac_16khz",
+      "level": 1,
+      "unique_codes": 193,
+      "entropy_bits": 7.231060262264098
+    },
+    {
+      "codec": "dac_16khz",
+      "level": 2,
+      "unique_codes": 318,
+      "entropy_bits": 8.158683169361321
+    },
+    {
+      "codec": "dac_16khz",
+      "level": 3,
+      "unique_codes": 327,
+      "entropy_bits": 8.198926737732428
+    },
+    {
+      "codec": "dac_16khz",
+      "level": 4,
+      "unique_codes": 334,
+      "entropy_bits": 8.245239730731713
+    },
+    {
+      "codec": "dac_16khz",
+      "level": 5,
+      "unique_codes": 345,
+      "entropy_bits": 8.32795142560815
+    },
+    {
+      "codec": "dac_16khz",
+      "level": 6,
+      "unique_codes": 346,
+      "entropy_bits": 8.333205862978199
+    },
+    {
+      "codec": "dac_16khz",
+      "level": 7,
+      "unique_codes": 347,
+      "entropy_bits": 8.342486605437594
+    },
+    {
+      "codec": "dac_16khz",
+      "level": 8,
+      "unique_codes": 345,
+      "entropy_bits": 8.326290665782498
+    },
+    {
+      "codec": "dac_16khz",
+      "level": 9,
+      "unique_codes": 346,
+      "entropy_bits": 8.338460300348245
+    },
+    {
+      "codec": "dac_16khz",
+      "level": 10,
+      "unique_codes": 345,
+      "entropy_bits": 8.3297029047315
+    },
+    {
+      "codec": "dac_16khz",
+      "level": 11,
+      "unique_codes": 345,
+      "entropy_bits": 8.3250625335018
+    },
+    {
+      "codec": "dac_16khz",
+      "level": 12,
+      "unique_codes": 346,
+      "entropy_bits": 8.328565491748499
+    }
+  ],
+  "speed": [
+    {
+      "codec": "encodec_24khz_6kbps",
+      "rtf": 0.015296261209220379,
+      "minutes_per_10h_audio": 9.177756725532227
+    },
+    {
+      "codec": "dac_16khz",
+      "rtf": 0.04623239874220739,
+      "minutes_per_10h_audio": 27.739439245324434
+    }
+  ],
+  "clips": "hf-internal-testing/librispeech_asr_dummy (clean/validation)",
+  "torch": "2.16.0",
+  "device": "mps"
+}

@@ -52,10 +52,10 @@ results/              figures/ and tables/ for the report
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
-pip install -e .
+pip install -e '.[notebooks,dev]'
 ```
 
-Dependencies are added to `pyproject.toml` once the codecs, detector and attribution library are chosen.
+Dependencies are declared in `pyproject.toml`. Codecs are loaded through Hugging Face `transformers`, and their weights download on first use.
 
 ## Conventions
 

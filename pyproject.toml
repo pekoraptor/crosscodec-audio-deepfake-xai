@@ -7,8 +7,22 @@ name = "crosscodec-xai"
 version = "0.1.0"
 description = "Explaining cross-codec failures of AI-generated speech detectors (codec cues and quantizer levels)"
 requires-python = ">=3.10"
-# Dependencies are decided once codecs, detector and attribution library are chosen (see docs/project.md, section 7).
-dependencies = []
+dependencies = [
+    "torch>=2.4",
+    "torchaudio>=2.4",
+    "transformers>=4.45",  # EncodecModel, DacModel
+    "numpy",
+    "pandas",
+    "soundfile",
+    "pyloudnorm",
+    "pyyaml",
+    "tqdm",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+notebooks = ["jupyter", "ipykernel"]
+dev = ["pytest"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
