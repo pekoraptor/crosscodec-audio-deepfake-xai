@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crosscodec-xai"
+version = "0.1.0"
+description = "Explaining cross-codec failures of AI-generated speech detectors (codec cues and quantizer levels)"
+requires-python = ">=3.10"
+# Dependencies are decided once codecs, detector and attribution library are chosen (see docs/project.md, section 7).
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Research project artifacts ---
+# Datasets and codec-processed audio (large, licensed)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+# Model checkpoints
+checkpoints/*
+!checkpoints/.gitkeep
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+# Experiment tracking
+wandb/
+mlruns/
+runs/
+lightning_logs/
+# Audio
+*.wav
+*.flac
+*.mp3
